@@ -48,8 +48,7 @@ visualize_search(G, bfs_order,
 """
     print(bfs_basic)
 
-# Run to print the first BFS code
-bfs()
+
 
 def bfs_with_path():
     bfs_path = """
@@ -116,6 +115,4 @@ visualize_search(G, bfs_order, bfs_path, "BFS Visualization", pos)
 """
     print(bfs_path)
 
-# Run to print the second BFS code
-bfs_with_path()
 
